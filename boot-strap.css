@@ -1,0 +1,21 @@
+/* Mobile first - default background */
+body {
+    background-color: red;
+    transition: background-color 0.3s;
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    body {
+        background-color: #fff3e0;
+    }
+}
+
+.hero-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.card {
+    margin-bottom: 20px;
+}
